@@ -1,0 +1,13 @@
+name = "Tierify - Prominence II Tweaks"
+filename = "tierify-prominence-tweaks-1.2.0.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5a14daf5c94f66dd6f46eab5ebaa74e2bd944975"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7291454
+project-id = 1367035

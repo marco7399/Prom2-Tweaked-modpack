@@ -1,0 +1,13 @@
+name = "Sortilege"
+filename = "Sortilege-1.20.1-1.6.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d2b141c8cea9b0d1b6ab4d4bb0fdef075367df1b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6185446
+project-id = 882488

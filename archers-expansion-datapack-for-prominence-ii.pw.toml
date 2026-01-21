@@ -1,0 +1,13 @@
+name = "Archers Expansion - Balacing Datapack for Prominence II"
+filename = "archers_expansion_spell_tweaks_1.20.1_1.1.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "25e8462b71fe3449da279eca09f52f3082976bed"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7012468
+project-id = 1347777

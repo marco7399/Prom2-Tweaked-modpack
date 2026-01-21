@@ -1,0 +1,13 @@
+name = "Spell Enchants Expanded - Fix for the RPG Enchants"
+filename = "spell_enchants_for_all_armor_edition_1.20.1-1.1.0.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e96e1660bb018aafd3c8ced3652d1eec58f15b83"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7408995
+project-id = 1411033

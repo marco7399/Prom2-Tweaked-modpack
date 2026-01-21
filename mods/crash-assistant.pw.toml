@@ -1,0 +1,13 @@
+name = "Crash Assistant"
+filename = "CrashAssistant-fabric-1.19-1.21.4-1.10.11.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "981fa22cc6c59dcbb6461d1adf49573633005803"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7108252
+project-id = 1154099

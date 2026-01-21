@@ -1,0 +1,13 @@
+name = "Only Excavators"
+filename = "OnlyExcavators-1.20.1-0.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f52be939d4c2afa695198f15e3b4b9ebd26ab145"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7249913
+project-id = 916271
